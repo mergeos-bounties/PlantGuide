@@ -1,0 +1,48 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Identify Request",
+  "type": "object",
+  "required": ["image_url", "plant_type"],
+  "properties": {
+    "image_url": {
+      "type": "string",
+      "format": "uri",
+      "description": "URL to plant image for analysis"
+    },
+    "plant_type": {
+      "type": "string",
+      "enum": ["indoor", "outdoor", "herb"],
+      "description": "Type of plant to identify"
+    },
+    "confidence_threshold": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1,
+      "description": "Minimum confidence threshold for identification"
+    }
+  }
+}
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Identify Request",
+  "type": "object",
+  "required": ["image_url", "plant_type"],
+  "properties": {
+    "image_url": {
+      "type": "string",
+      "format": "uri",
+      "description": "URL to plant image for analysis"
+    },
+    "plant_type": {
+      "type": "string",
+      "enum": ["indoor", "outdoor", "herb"],
+      "description": "Type of plant to identify"
+    },
+    "confidence_threshold": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1,
+      "description": "Minimum confidence threshold for identification"
+    }
+  }
+}
