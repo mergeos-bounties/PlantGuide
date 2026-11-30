@@ -5,6 +5,32 @@ from pathlib import Path
 from plantguide.care.cards import care_card_for_species
 from plantguide.identify.pipeline import identify_from_sample, identify_from_tags
 
+# JSON Schema Contracts
+SCHEMA_VERSION = "1.0.0"
+IDENTIFY_REQUEST_SCHEMA = {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "title": "Identify Request",
+    "type": "object",
+    "required": ["image_url", "plant_type"],
+    "properties": {
+        "image_url": {"type": "string", "format": "uri"},
+        "plant_type": {"type": "string", "enum": ["indoor", "outdoor", "herb"]},
+        "confidence_threshold": {"type": "number", "minimum": 0, "maximum": 1},
+    },
+}
+
+CARE_SCHEDULE_SCHEMA = {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "title": "Care Schedule",
+    "type": "object",
+    "required": ["water_frequency", "light_requirements"],
+    "properties": {
+        "water_frequency": {"type": "string", "enum": ["daily", "weekly", "monthly"]},
+        "light_requirements": {"type": "string", "enum": ["low", "medium", "high"]},
+        "feeding_schedule": {"type": "string", "default": "monthly"},
+    },
+}
+
 
 def assess_for_app(tags: str | list[str], *, top_k: int = 3) -> dict:
     """Stable JSON contract for plant-care apps."""

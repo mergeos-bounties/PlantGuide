@@ -139,6 +139,45 @@ plantguide care water -s monstera_deliciosa --season summer
 plantguide app demo --sample data/samples/obs_monstera.json --out data/out/e2e-monstera-care-report.json
 ```
 
+## Integration
+
+### SDK Contracts
+
+We provide JSON schema contracts and TypeScript types for integration:
+
+- **JSON Schema**:
+  - `identify` request schema (see [identify.schema.json](schemas/identify.schema.json))
+  - `care` schedule schema (see [care.schema.json](schemas/care.schema.json))
+  
+- **TypeScript Types**:
+  ```typescript
+  // src/sdk/typescript/index.d.ts
+  interface IdentifyRequest {
+    image_url: string;
+    plant_type: "indoor" | "outdoor" | "herb";
+    confidence_threshold?: number;
+  }
+
+  interface CareSchedule {
+    water_frequency: "daily" | "weekly" | "monthly";
+    light_requirements: "low" | "medium" | "high";
+    feeding_schedule?: string;
+  }
+  ```
+
+### Usage Example
+```typescript
+import { IdentifyRequest, CareSchedule } from 'plantguide-sdk';
+
+const request: IdentifyRequest = {
+  image_url: "https://example.com/plant.jpg",
+  plant_type: "indoor"
+};
+
+const response = await identifyPlant(request);
+console.log(response.care_schedule);
+```
+
 ---
 
 ## CLI reference

@@ -1,0 +1,46 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Care Schedule",
+  "type": "object",
+  "required": ["water_frequency", "light_requirements"],
+  "properties": {
+    "water_frequency": {
+      "type": "string",
+      "enum": ["daily", "weekly", "monthly"],
+      "description": "How often to water the plant"
+    },
+    "light_requirements": {
+      "type": "string",
+      "enum": ["low", "medium", "high"],
+      "description": "Light needs for optimal growth"
+    },
+    "feeding_schedule": {
+      "type": "string",
+      "default": "monthly",
+      "description": "Nutrient feeding frequency"
+    }
+  }
+}
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Care Schedule",
+  "type": "object",
+  "required": ["water_frequency", "light_requirements"],
+  "properties": {
+    "water_frequency": {
+      "type": "string",
+      "enum": ["daily", "weekly", "monthly"],
+      "description": "How often to water the plant"
+    },
+    "light_requirements": {
+      "type": "string",
+      "enum": ["low", "medium", "high"],
+      "description": "Light needs for optimal growth"
+    },
+    "feeding_schedule": {
+      "type": "string",
+      "default": "monthly",
+      "description": "Nutrient feeding frequency"
+    }
+  }
+}
