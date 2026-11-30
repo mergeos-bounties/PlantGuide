@@ -250,6 +250,8 @@ plantguide demo photo
 
 ## MergeOS bounties
 
+See **[CONTRIBUTING.md](CONTRIBUTING.md)** for setup instructions, development workflow, and contribution guidelines.
+
 Star → claim issue → PR to **master** → MRG **25–200**.  
 Photo/vision upgrades, more species packs, and real image models welcome.  
 See [mergeos](https://github.com/mergeos-bounties/mergeos), [docs/BOUNTY.md](docs/BOUNTY.md), and [Species Photo Evidence Requirements](docs/species-photo-evidence.md).

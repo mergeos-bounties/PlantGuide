@@ -69,3 +69,81 @@ Suggested starting points:
 ## Need Help?
 
 Open a [Discussion](https://github.com/mergeos-bounties/PlantGuide/discussions) or ask in the relevant issue.
+# Contributing to PlantGuide
+
+Thank you for your interest in contributing to PlantGuide! We welcome bug reports, feature additions, plant species catalogs, and documentation improvements.
+
+## Claiming a Bounty (MergeOS MRG)
+
+If you are working on a GitHub issue associated with a MergeOS bounty:
+1. Star https://github.com/mergeos-bounties/mergeos and https://github.com/mergeos-bounties/PlantGuide.
+2. Comment on the issue: `I claim this bounty`
+3. Comment on MergeOS [Claim Token #1](https://github.com/mergeos-bounties/mergeos/issues/1) with a link to your issue.
+4. Open a pull request to `master` with `Fixes #<issue-number>` in your PR description.
+
+See [docs/BOUNTY.md](docs/BOUNTY.md) for full policy and details.
+
+## Development Setup
+
+1. Clone the repository and install in editable mode with development dependencies:
+   ```bash
+   pip install -e ".[dev]"
+   ```
+2. Verify your installation by running the test suite:
+   ```bash
+   pytest
+   ```
+
+## Running Tests & Checks
+
+- Run tests with pytest:
+  ```bash
+  pytest
+  ```
+- Run formatting and lint checks:
+  ```bash
+  ruff check src tests
+  ```
+
+## Good First Issues
+
+Looking for where to start? Look for issues labeled with `good first issue` in our issue tracker, or check out [docs/guides/README.md](docs/guides/README.md) for multilingual contributor guides on adding species photo packs and care cards.
+# Contributing to PlantGuide
+
+Thank you for your interest in contributing to PlantGuide! We welcome bug reports, feature additions, plant species catalogs, and documentation improvements.
+
+## Claiming a Bounty (MergeOS MRG)
+
+If you are working on a GitHub issue associated with a MergeOS bounty:
+1. Star https://github.com/mergeos-bounties/mergeos and https://github.com/mergeos-bounties/PlantGuide.
+2. Comment on the issue: `I claim this bounty`
+3. Comment on MergeOS [Claim Token #1](https://github.com/mergeos-bounties/mergeos/issues/1) with a link to your issue.
+4. Open a pull request to `master` with `Fixes #<issue-number>` in your PR description.
+
+See [docs/BOUNTY.md](docs/BOUNTY.md) for full policy and details.
+
+## Development Setup
+
+1. Clone the repository and install in editable mode with development dependencies:
+   ```bash
+   pip install -e ".[dev]"
+   ```
+2. Verify your installation by running the test suite:
+   ```bash
+   pytest
+   ```
+
+## Running Tests & Checks
+
+- Run tests with pytest:
+  ```bash
+  pytest
+  ```
+- Run formatting and lint checks:
+  ```bash
+  ruff check src tests
+  ```
+
+## Good First Issues
+
+Looking for where to start? Look for issues labeled with `good first issue` in our issue tracker, or check out [docs/guides/README.md](docs/guides/README.md) for multilingual contributor guides on adding species photo packs and care cards.
