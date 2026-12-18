@@ -4,30 +4,34 @@
   "scientific_name": "Dracaena marginata",
   "tags": [
     "indoor",
-    "tree",
-    "low water",
-    "air purifying",
+    "tree-like",
+    "upright",
+    "thin leaves",
     "easy",
-    "office"
+    "air-purifying",
+    "drought-tolerant",
+    "medium light",
+    "pet-toxic",
+    "office plant"
   ],
   "care": {
-    "summary": "Upright cane plant with narrow red-edged leaves; tolerant of lower light and irregular watering.",
-    "light": "Bright indirect; tolerates medium light",
-    "water": "Allow top third of soil to dry between waterings",
+    "summary": "Slender tree-like plant with thin, arching leaves edged in red; air-purifying.",
+    "light": "Medium to bright indirect light; tolerates low light",
+    "water": "When top soil is dry; less in winter",
     "soil": "Well-draining potting mix",
-    "humidity": "Average; higher helps leaf tips",
-    "temperature_c": "18-27",
-    "fertilizer": "Dilute houseplant feed monthly in spring/summer",
-    "toxicity": "Toxic to pets if ingested",
+    "humidity": "Average",
+    "temperature_c": "18-24",
+    "fertilizer": "Balanced liquid feed monthly in spring and summer",
+    "toxicity": "Toxic if ingested",
     "common_issues": [
-      "Brown tips from fluoride or dry air",
+      "Brown leaf tips from fluoride or low humidity",
       "Yellow leaves from overwatering",
-      "Leggy growth in deep shade"
+      "Leaf drop from sudden temperature changes"
     ],
     "tips": [
-      "Rotate pot monthly for even growth",
-      "Wipe dust from leaves",
-      "Avoid cold drafts"
+      "Use filtered water to avoid fluoride",
+      "Dust leaves for better light absorption",
+      "Can be pruned to control height"
     ]
   }
 }

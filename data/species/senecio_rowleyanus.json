@@ -3,31 +3,35 @@
   "common_name": "String of Pearls",
   "scientific_name": "Curio rowleyanus",
   "tags": [
+    "indoor",
     "succulent",
     "trailing",
-    "hanging",
-    "bright light",
-    "indoor",
-    "drought tolerant"
+    "bead-like leaves",
+    "easy",
+    "bright indirect light",
+    "well-draining soil",
+    "sparse water",
+    "pet-toxic",
+    "hanging basket"
   ],
   "care": {
-    "summary": "Trailing bead-like leaves; bright light and sparse water.",
-    "light": "Bright indirect to some direct morning sun",
-    "water": "When soil is fully dry; avoid wet crown",
-    "soil": "Cactus/succulent mix",
+    "summary": "Trailing succulent with bead-like leaves on cascading stems; easy hanging plant.",
+    "light": "Bright indirect light; some direct morning sun",
+    "water": "When soil is completely dry; very sparse in winter",
+    "soil": "Well-draining cactus/succulent mix",
     "humidity": "Low to average",
-    "temperature_c": "15-28",
-    "fertilizer": "Light feed 2–3× growing season",
+    "temperature_c": "18-24",
+    "fertilizer": "Diluted succulent feed monthly in growing season",
     "toxicity": "Toxic if ingested",
     "common_issues": [
-      "Shrivelled pearls from underwatering",
-      "Rot from overwatering",
-      "Stretching in low light"
+      "Beads shriveling from underwatering",
+      "Root rot from overwatering",
+      "Leggy growth from low light"
     ],
     "tips": [
-      "Hang near a bright window",
-      "Propagate stem sections on soil",
-      "Use shallow pots with drainage"
+      "Grow in hanging pot to showcase trailing stems",
+      "Propagate easily by stem cuttings",
+      "Protect from frost"
     ]
   }
 }

@@ -3,31 +3,35 @@
   "common_name": "Philodendron Brasil",
   "scientific_name": "Philodendron hederaceum 'Brasil'",
   "tags": [
-    "philodendron",
+    "indoor",
     "trailing",
     "variegated",
-    "indoor",
-    "heart leaf",
-    "climbing"
+    "easy",
+    "pet-toxic",
+    "medium light",
+    "humidity",
+    "moist soil",
+    "hanging basket",
+    "fast-growing"
   ],
   "care": {
-    "summary": "Easy trailing philodendron with lime-and-green heart leaves.",
-    "light": "Medium to bright indirect",
-    "water": "Water when top 2 cm soil is dry",
-    "soil": "Airy potting mix with perlite",
-    "humidity": "Average to medium",
+    "summary": "Trailing philodendron with heart-shaped leaves variegated in yellow and green.",
+    "light": "Medium to bright indirect light; tolerates lower light",
+    "water": "When top inch of soil is dry",
+    "soil": "Well-draining potting mix",
+    "humidity": "Average to high",
     "temperature_c": "18-27",
-    "fertilizer": "Monthly in growing season",
+    "fertilizer": "Balanced liquid feed monthly in spring and summer",
     "toxicity": "Toxic if ingested",
     "common_issues": [
-      "Yellow leaves from overwatering",
-      "Leggy vines in low light",
-      "Pale variegation without light"
+      "Variegation fading from low light",
+      "Leggy growth from insufficient light",
+      "Yellow leaves from overwatering"
     ],
     "tips": [
-      "Pinch tips to branch",
-      "Provide moss pole if climbing",
-      "Wipe leaves monthly"
+      "Grow in hanging pot or with climbing support",
+      "Prune to encourage bushier growth",
+      "Propagate easily by stem cuttings in water"
     ]
   }
 }

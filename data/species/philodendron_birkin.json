@@ -1,0 +1,37 @@
+{
+  "id": "philodendron_birkin",
+  "common_name": "Philodendron Birkin",
+  "scientific_name": "Philodendron 'Birkin'",
+  "tags": [
+    "indoor",
+    "variegated",
+    "white stripes",
+    "easy",
+    "pet-toxic",
+    "medium light",
+    "humidity",
+    "moist soil",
+    "compact",
+    "slow-growing"
+  ],
+  "care": {
+    "summary": "Compact philodendron with dark green leaves featuring creamy white pinstripes.",
+    "light": "Medium to bright indirect light; avoids direct sun",
+    "water": "When top inch of soil is dry",
+    "soil": "Well-draining potting mix",
+    "humidity": "Average to high",
+    "temperature_c": "18-27",
+    "fertilizer": "Balanced liquid feed monthly in spring and summer",
+    "toxicity": "Toxic if ingested",
+    "common_issues": [
+      "White stripes fading from low light",
+      "Brown leaf tips from low humidity",
+      "Yellow leaves from overwatering"
+    ],
+    "tips": [
+      "Higher humidity keeps variegation crisp",
+      "Rotate for even growth",
+      "Slow-growing \u2014 be patient"
+    ]
+  }
+}

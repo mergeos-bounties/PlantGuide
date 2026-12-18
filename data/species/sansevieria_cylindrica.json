@@ -1,33 +1,37 @@
 {
   "id": "sansevieria_cylindrica",
   "common_name": "Cylindrical Snake Plant",
-  "scientific_name": "Dracaena angolensis (Sansevieria cylindrica)",
+  "scientific_name": "Dracaena angolensis",
   "tags": [
-    "houseplant",
-    "succulent-like",
-    "low light tolerant",
-    "drought",
-    "architectural",
-    "beginner"
+    "indoor",
+    "succulent",
+    "upright",
+    "cylindrical leaves",
+    "easy",
+    "air-purifying",
+    "drought-tolerant",
+    "low light",
+    "pet-toxic",
+    "office plant"
   ],
   "care": {
-    "summary": "Upright round leaves; thrives on neglect and bright indirect light.",
-    "light": "Bright indirect to partial sun; tolerates low light",
-    "water": "Sparingly; fully dry between waterings",
-    "soil": "Very free-draining cactus/succulent mix",
+    "summary": "Upright succulent with cylindrical, spear-like leaves; nearly indestructible.",
+    "light": "Low to bright indirect light; tolerates some direct sun",
+    "water": "When soil is fully dry; sparse in winter",
+    "soil": "Cactus/succulent mix with grit",
     "humidity": "Low to average",
-    "temperature_c": "15-30",
-    "fertilizer": "Dilute feed 2–3× per year in warm months",
-    "toxicity": "Mildly toxic if ingested (pets/children)",
+    "temperature_c": "15-29",
+    "fertilizer": "Sparse feed in growing season only",
+    "toxicity": "Toxic if ingested",
     "common_issues": [
-      "Root rot from wet soil",
-      "Soft leaves from cold + water",
-      "Pale growth in deep shade"
+      "Root rot from overwatering",
+      "Mushy leaves from cold",
+      "Dusty leaf surfaces"
     ],
     "tips": [
-      "Excellent for dry apartments",
-      "Do not bury leaves deeper than crown",
-      "Wipe dust so leaves can photosynthesize"
+      "Use heavy pot \u2014 tall leaves tip easily",
+      "Wipe leaves monthly",
+      "Propagate by leaf cuttings or division"
     ]
   }
 }

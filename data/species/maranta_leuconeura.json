@@ -5,29 +5,33 @@
   "tags": [
     "indoor",
     "prayer plant",
+    "folding leaves",
+    "easy",
+    "pet-safe",
+    "low light",
     "humidity",
-    "foliage",
-    "bright indirect",
-    "pet-friendly"
+    "moist soil",
+    "colorful",
+    "tropical"
   ],
   "care": {
-    "summary": "Striking patterned leaves that fold at night; enjoys humidity and even moisture.",
-    "light": "Bright indirect; avoid harsh direct sun",
-    "water": "Keep evenly moist; never bone-dry",
-    "soil": "Airy, peat-based, well-draining mix",
-    "humidity": "High preferred",
+    "summary": "Prayer plant with leaves that fold up at night; colorful patterned foliage.",
+    "light": "Low to medium indirect light; avoids direct sun",
+    "water": "Keep soil consistently moist but not soggy",
+    "soil": "Moisture-retentive, well-draining mix",
+    "humidity": "High",
     "temperature_c": "18-27",
-    "fertilizer": "Half-strength monthly in growing season",
-    "toxicity": "Generally non-toxic to pets",
+    "fertilizer": "Diluted balanced feed monthly in spring and summer",
+    "toxicity": "Non-toxic to cats and dogs",
     "common_issues": [
-      "Crispy edges from low humidity",
-      "Yellow leaves from overwatering",
-      "Faded patterns in low light"
+      "Leaf edges browning from low humidity or tap water",
+      "Leaves not closing at night from too much light",
+      "Yellow leaves from overwatering"
     ],
     "tips": [
-      "Use filtered water if tips brown",
-      "Mist or tray for humidity",
-      "Rotate pot weekly for even growth"
+      "Use filtered or distilled water",
+      "Group with other plants to raise humidity",
+      "Leaves move with light cycle \u2014 normal behavior"
     ]
   }
 }
