@@ -1,0 +1,37 @@
+{
+  "id": "schlumbergera_truncata",
+  "common_name": "Christmas Cactus",
+  "scientific_name": "Schlumbergera truncata",
+  "tags": [
+    "indoor",
+    "succulent",
+    "flowering",
+    "winter-bloom",
+    "easy",
+    "pet-safe",
+    "bright indirect light",
+    "well-draining soil",
+    "moderate water",
+    "humidity"
+  ],
+  "care": {
+    "summary": "Flattened stem segments with colorful winter blooms; epiphytic cactus native to Brazilian rainforests.",
+    "light": "Bright indirect light; some direct morning sun in winter",
+    "water": "When top inch of soil is dry; less in fall to encourage blooms",
+    "soil": "Well-draining cactus/succulent mix with organic matter",
+    "humidity": "Average to high",
+    "temperature_c": "15-21",
+    "fertilizer": "Balanced monthly spring through early fall",
+    "toxicity": "Non-toxic to cats and dogs",
+    "common_issues": [
+      "Bud drop from temperature changes or moving",
+      "Root rot from overwatering",
+      "Segments shriveling from underwatering"
+    ],
+    "tips": [
+      "Keep in same spot once buds form",
+      "Higher humidity encourages more blooms",
+      "Propagate by stem cuttings in water or soil"
+    ]
+  }
+}

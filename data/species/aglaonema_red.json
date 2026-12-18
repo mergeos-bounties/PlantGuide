@@ -1,0 +1,37 @@
+{
+  "id": "aglaonema_red",
+  "common_name": "Red Aglaonema",
+  "scientific_name": "Aglaonema commutatum 'Red'",
+  "tags": [
+    "indoor",
+    "colorful leaves",
+    "red",
+    "easy",
+    "low light",
+    "pet-toxic",
+    "humidity",
+    "moist soil",
+    "office plant",
+    "slow-growing"
+  ],
+  "care": {
+    "summary": "Colorful foliage plant with red-tinged leaves; thrives in low light.",
+    "light": "Low to medium indirect light; avoids direct sun",
+    "water": "When top inch of soil is dry",
+    "soil": "Well-draining potting mix that retains some moisture",
+    "humidity": "Average to high",
+    "temperature_c": "18-27",
+    "fertilizer": "Balanced liquid feed monthly in growing season",
+    "toxicity": "Toxic if ingested",
+    "common_issues": [
+      "Leaf color fading from too much or too little light",
+      "Brown leaf tips from low humidity",
+      "Yellow leaves from overwatering"
+    ],
+    "tips": [
+      "Higher humidity intensifies leaf color",
+      "Keep away from cold drafts",
+      "Dust leaves regularly"
+    ]
+  }
+}

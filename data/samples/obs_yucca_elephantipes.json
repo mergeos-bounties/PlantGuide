@@ -1,0 +1,10 @@
+{
+  "id": "obs_yucca_elephantipes",
+  "tags": [
+    "indoor",
+    "tree-like",
+    "upright",
+    "easy"
+  ],
+  "expected_species": "yucca_elephantipes"
+}

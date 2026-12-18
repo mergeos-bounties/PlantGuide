@@ -1,33 +1,37 @@
 {
   "id": "calathea_medallion",
   "common_name": "Calathea Medallion",
-  "scientific_name": "Goeppertia veitchiana",
+  "scientific_name": "Goeppertia veitchiana 'Medallion'",
   "tags": [
-    "prayer plant",
-    "striped",
-    "tropical",
-    "humidity",
     "indoor",
-    "patterned leaves"
+    "prayer plant",
+    "round leaves",
+    "medium",
+    "pet-safe",
+    "low light",
+    "humidity",
+    "moist soil",
+    "colorful",
+    "tropical"
   ],
   "care": {
-    "summary": "Showy patterned foliage that folds at night; loves humidity and filtered light.",
-    "light": "Medium to bright indirect; no direct sun",
-    "water": "Keep evenly moist with soft water when possible",
-    "soil": "Airy peat-free mix with perlite",
+    "summary": "Prayer plant with large round leaves featuring dark green and silver patterns.",
+    "light": "Low to medium indirect light; avoids direct sun",
+    "water": "Keep soil consistently moist but not soggy",
+    "soil": "Moisture-retentive, well-draining mix",
     "humidity": "High",
-    "temperature_c": "18-26",
-    "fertilizer": "Half-strength monthly in growing season",
-    "toxicity": "Non-toxic to pets (generally)",
+    "temperature_c": "18-27",
+    "fertilizer": "Diluted balanced feed monthly in spring and summer",
+    "toxicity": "Non-toxic to cats and dogs",
     "common_issues": [
-      "Crispy edges from dry air",
-      "Browning from hard water",
-      "Spider mites"
+      "Leaf edges browning from low humidity",
+      "Leaf curling from underwatering or cold",
+      "Fading patterns from too much light"
     ],
     "tips": [
-      "Group with other plants",
-      "Avoid cold drafts",
-      "Wipe leaves gently"
+      "Use filtered water to avoid leaf spotting",
+      "Keep away from cold drafts and AC",
+      "Leaves fold at night \u2014 normal prayer plant behavior"
     ]
   }
 }

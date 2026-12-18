@@ -3,32 +3,35 @@
   "common_name": "Spineless Yucca",
   "scientific_name": "Yucca elephantipes",
   "tags": [
-    "succulent",
-    "arid",
-    "drought tolerant",
+    "indoor",
     "tree-like",
-    "sword-shaped leaves",
-    "full sun",
-    "xeric"
+    "upright",
+    "easy",
+    "bright light",
+    "drought-tolerant",
+    "well-draining soil",
+    "pet-toxic",
+    "statement plant",
+    "slow-growing"
   ],
   "care": {
-    "summary": "Tree-like succulent with sword-shaped leaves; very low maintenance.",
-    "light": "Full sun to partial shade",
-    "water": "Infrequent; drought tolerant once established",
-    "well_draining": true,
-    "soil": "Well-draining, sandy soil",
+    "summary": "Tree-like indoor plant with sword-like leaves; slow-growing statement plant.",
+    "light": "Bright indirect light; tolerates some direct sun",
+    "water": "When top few inches of soil are dry",
+    "soil": "Well-draining potting mix with sand",
     "humidity": "Low to average",
-    "temperature_c": "10-30",
-    "fertilizer": "Light; balanced fertilizer in spring",
-    "toxicity": "Mildly toxic to pets if ingested",
+    "temperature_c": "15-29",
+    "fertilizer": "Balanced feed monthly in spring and summer",
+    "toxicity": "Toxic if ingested",
     "common_issues": [
-      "Brown leaf tips from low humidity",
-      "Pest issues indoors (spider mites)"
+      "Yellow leaves from overwatering",
+      "Brown leaf tips from low humidity or fluoride",
+      "Stem rot from water in crown"
     ],
     "tips": [
-      "Can tolerate some shade outdoors",
-      "Wipe leaves to prevent dust buildup",
-      "Prune dead leaves at base"
+      "Rotate for even growth",
+      "Dust leaves regularly",
+      "Can grow quite tall over years"
     ]
   }
 }
